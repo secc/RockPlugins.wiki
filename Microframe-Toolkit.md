@@ -11,7 +11,7 @@ This is where you will set up your individual signs in Rock. You will need to co
 If you are using a cloud based or paid hosting solution you will need to do additional work to get Rock to communicate with your signs. A VPN option can be possibility. Additionally you could create separate ports for each of your signs and then have your network route each sign to the appropriate visual pager. The configuration and security of your network is a topic beyond the scope of this document.
 
 ##  Microframe Pager
-This page allows you to send codes to the pagers. Select a category on the left then on the right you can add codes to the pagers of that category. Clicking the X besides a code will remove it from the pagers.
+This page allows you to send codes to the pagers. Select a category on the left then on the right you can add codes to the pagers of that category. Clicking the X beside a code will remove it from the pagers.
 
 ## Update Pager Job
 By default the pagers will show a code for about 42 minute before auto clearing. This is preconfigured in the visual pagers themselves. If the signs auto clear, the Microframe Management Toolkit will not be notified and will keep the code displayed long after all the pagers have cleared. This plugin includes a job that you can set up to automatically keep Rock and the visual pagers in sync.
