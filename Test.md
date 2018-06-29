@@ -1,0 +1,1 @@
+Welcome to the Rock Plugins wiki for Southeast Christian Church.  From here you can find all the information you need regarding the plugins we've created.  If you have any comments or concerns please hit us up on Slack or email applications@secc.org.
