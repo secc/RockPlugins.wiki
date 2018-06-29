@@ -1,0 +1,1 @@
+The connections digest plugin is simply a Rock Job and a System Email for sending each connector a scheduled email giving them an updated status on their current connections.
