@@ -1,4 +1,4 @@
-The Microframe Management Toolkit integrates with [Microframe](https://www.microframecorp.com/) network enabled pagers. It allows for updating signs by category and work with cloud based systems.
+The Microframe Management Toolkit integrates with [Microframe](https://www.microframecorp.com/) network enabled visual pagers. It allows for updating signs by category and work with cloud based systems.
 
 Installing the plugin will add a new page to Admin Tools> Installed Plugins.
 
