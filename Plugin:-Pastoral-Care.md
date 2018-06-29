@@ -1,4 +1,4 @@
-This is the landing page for the Pastoral Care ministry area:
+When the plugin is initially installed, a Pastoral Care option will be available in the "Installed Plugins" section in  Rock's "Admin Tools" section.  As an administrator, you will probably want to move this into a more permanent location within Rock.  The first page is the menu page for the Pastoral Care plugin and looks like this:
 
 ![Pastoral Care Home Page](https://rock.secc.org/Content/RockBlog/Plugins/PastoralCare/Home.jpg)
 
