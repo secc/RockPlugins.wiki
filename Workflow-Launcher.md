@@ -1,4 +1,3 @@
-## Plugin Description
 The workflow launcher is a block and a job that are useful for starting workflows with sets of entities.  It was developed to provide a set of tools to make administration of Rock just a little easier.  Please note that it is very easy to launch a LOT of workflows very quickly so be careful!
 
 ### Workflow Launcher Block
