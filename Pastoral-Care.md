@@ -6,7 +6,7 @@ When the plugin is initially installed, a Pastoral Care option will be available
 #### 1. Add Hospitals and Nursing Homes
 Also, you will need to add new Hospitals and Nursing Homes for the dropdown menus, those will be entered as Defined Types.  In Rock, go to the Toolbox -> General Settings -> Defined Types.  In that list you should see “Hospitals” and “Nursing Homes”.  If you edit those Defined Types you can add values for all your applicable organizations for your church.
 
-#### 1. Update the Menu Location
+#### 2. Update the Menu Location
 As an administrator, you will probably want to move this into a more permanent location within Rock.  The first page is the menu page for the Pastoral Care plugin and looks like this:
 
 ![Pastoral Care Home Page](https://rock.secc.org/Content/RockBlog/Plugins/PastoralCare/Home.jpg)
