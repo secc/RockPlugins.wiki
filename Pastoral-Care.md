@@ -1,11 +1,17 @@
 Does the date April 2, 2014 mean anything to most of us?  Probably not.  But to Ted Decker, this is the day his mom went to the hospital.  Unfortunately, we don't know anything about how the Pastoral Care team at The Rock Solid Church continued to follow up with Ted.  Fortunately, that story can be different at your church with a little help from the the Pastoral Care package!  This package contains a handful of blocks and workflows (that you can customize) to keep track of hospital visitations, nursing home residents, and homebound members and attendees of your church.
 
 ### Getting Started
-When the plugin is initially installed, a Pastoral Care option will be available in the "Installed Plugins" section in  Rock's "Admin Tools" section.  As an administrator, you will probably want to move this into a more permanent location within Rock.  The first page is the menu page for the Pastoral Care plugin and looks like this:
+When the plugin is initially installed, a Pastoral Care option will be available in the "Installed Plugins" section in  Rock's "Admin Tools" section.  
+
+#### Add Hospitals and Nursing Homes
+Also, you will need to add new Hospitals and Nursing Homes for the dropdown menus, those will be entered as Defined Types.  In Rock, go to the Toolbox -> General Settings -> Defined Types.  In that list you should see “Hospitals” and “Nursing Homes”.  If you edit those Defined Types you can add values for all your applicable organizations for your church.
+
+#### Update the Menu Location
+As an administrator, you will probably want to move this into a more permanent location within Rock.  The first page is the menu page for the Pastoral Care plugin and looks like this:
 
 ![Pastoral Care Home Page](https://rock.secc.org/Content/RockBlog/Plugins/PastoralCare/Home.jpg)
 
-Also, you will probably need to add new Hospitals and Nursing Homes for the dropdown menus, those will be entered as Defined Types.  In Rock, go to the Toolbox -> General Settings -> Defined Types.  In that list you should see “Hospitals” and “Nursing Homes”.  If you edit those Defined Types you can add values for all your applicable organizations for your church.
+
 
 ### Adding a New Entry
 The following 2 screenshots show how you would enter data for a new hospitalization/nursing home resident:
