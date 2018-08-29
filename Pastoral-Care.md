@@ -19,6 +19,8 @@ The following 2 screenshots show how you would enter data for a new hospitalizat
 ![Add Hospitalization](https://rock.secc.org/Content/RockBlog/Plugins/PastoralCare/Hospitalization.jpg)
 ![Add Nursing Home Person](https://rock.secc.org/Content/RockBlog/Plugins/PastoralCare/Nursing%20Home.jpg)
 
+As a point of clarification, the "Requested by" field is for capturing a Rock person and will default to the current staff member or volunteer who is logged in and entering the request into Rock. "Notified By" is a free form text field to be used to help specify who called the church to report it. Often when a hospitalization or nursing home resident is reported to the church it will be reported by a family member, friend, or possibly a staff member of the facility. Often those people are not actually in Rock or you might not catch all their information so this lets you enter whatever you need to enter in the field.
+
 ### Dashboard
 The next two screenshots show the dashboard entries for Hospitalizations and Homebound people:
  
