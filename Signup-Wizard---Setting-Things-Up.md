@@ -26,6 +26,7 @@ Next, create a new connection opportunity by going to "Connections" -> Click the
 After getting the connection opportunity completed, the next step is to actually create a couple pages for the actual signup.  The pages will be a page for the Signup Wizard and a separate page for the Signup Form which adds them to the connection opportunity.  In this example the page was created in the "Connect" section in the Rock Solid Church Demo site.  The page structure looked something like the following:
 
 > Home > Connect > Special Event 
+
 > Home > Connect > Special Event > Signup
 
 The following screenshot shows the modal adding the signup page as a child to the Special Event page:
