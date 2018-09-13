@@ -6,7 +6,7 @@ Shine Screenshot
 
 Once you have the plugin installed, please follow this tutorial to get started:
 
-    1. Setting things up
+    1. [Setting Things Up](Signup-Wizard-Setting-Things-Up)
     2. The Volunteer Genius signup
     3. A Card Page signup
     4. Card Wizard signup
