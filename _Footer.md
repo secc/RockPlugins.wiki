@@ -1,1 +1,1 @@
-**The reach of the web and power of data to make disciples.**
+**Connecting people to Jesus and one another by combining the reach of the web and the power of data**
