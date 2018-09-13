@@ -1,4 +1,5 @@
-# Signup Wizard - Setting Things Up
+[< Back](Signup-Wizard)
+
 The easiest way to get to know the signup wizard plugin is to review some instructions on how to set up a sample volunteer signup.  In this example, we will be configuring a sample event where we will be serving breakfast in a separate room during each service on a normal Sunday morning.  This will be hosted at 2 different campuses.  We will have 4 different roles and it will be served during 3 different services.  Follow these steps to get started:
 
 ### Step 1 - Create a new Group Type
