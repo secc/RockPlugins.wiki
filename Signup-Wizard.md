@@ -13,5 +13,7 @@ The following screenshots show a couple examples of how we have used this functi
 
  [![Easter Together Signup](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/Easter%20Signup.jpg)](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/Easter%20Signup.mp4)
 
+
 This is the volunteer registration page for our annual Shine event:
+
 ![Shine](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/Shine.png)
