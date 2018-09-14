@@ -5,7 +5,7 @@ Once you have the plugin installed, please follow this tutorial to get started:
 
 1. [Setting Things Up](Signup-Wizard---Setting-Things-Up)
 2. [The Volunteer Genius signup](Signup-Wizard---Volunteer-Genius)
-3. [A Card Page signup](Signup-Wizard---Card-Page)
+3. [Card Page signup](Signup-Wizard---Card-Page)
 4. [Card Wizard signup](Signup-Wizard---Card-Wizard)
 
 ## Some Examples
