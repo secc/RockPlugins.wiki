@@ -34,10 +34,23 @@ The following screenshot shows the modal adding the signup page as a child to th
 
 ![Add Page](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/4AddSignupPage.png)
 
-### Step 5 - Add blocks to the page
+### Step 5 - Add The Signup Form - Connections block to the page
 
 Next add the Signup Form block to the Signup page.  While this page is a child of the Event page, it's easier if it gets configured first.  Adding the block will look something like this in the Modal:
 
 ![Add Signup Block](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/5AddSignupBlock.png)
 
-### Step 6 - Configure the Signup Wizard block
+### Step 6 - Configure the Signup Wizard Block
+
+Next add the Signup Wizard block to the "Special Event" page that was created in the previous step.  This will require some basic configuration which is detailed out here: 
+
+**Set the Connections Signup Page**
+Pick the signup form page from this list (Home > Connect > Special Event > Signup)
+![Connections Signup Page](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/6PickSignupFormPage.png)
+[Block Configuration](Signup-Wizard-Block-Configuration)
+
+**Set the Block Settings**
+The rest of the block settings will need to be set as follows.  Please note, more information about how these block settings work can be found here: [Signup Wizard Block Settings](Signup-Wizard---Block-Settings)
+![Signup Wizard Block Settings](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/7SignupWizardBlockSettings.png)
+
+
