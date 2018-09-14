@@ -45,11 +45,13 @@ Next add the Signup Form block to the Signup page.  While this page is a child o
 Next add the Signup Wizard block to the "Special Event" page that was created in the previous step.  This will require some basic configuration which is detailed out here: 
 
 **Set the Connections Signup Page**
+
 Pick the signup form page from this list (Home > Connect > Special Event > Signup)
 
 ![Connections Signup Page](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/6PickSignupFormPage.png)
 
 **Set the Block Settings**
+
 The rest of the block settings will need to be set as follows.  Please note, more information about how these block settings work can be found here: [Signup Wizard Block Settings](Signup-Wizard---Block-Configuration)
 
 ![Signup Wizard Block Settings](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/7SignupWizardBlockSettings.png)
