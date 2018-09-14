@@ -26,5 +26,5 @@ You'll need to update the block settings on the signup form to add the "Service"
 
 Once that is saved, you should now see that the service time will automatically flow into connections based on values passed through from the Signup Wizard:
 
-![Signup Form with Service Attribute](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/12SignupFormWithService.png)
+![Signup Form with Service Attribute](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/13SignupFormWithService.png)
 
