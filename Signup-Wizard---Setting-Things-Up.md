@@ -62,6 +62,8 @@ Now just save the block settings and you should get something like this!  If you
 
 ![Signup Wizard](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/8SignupWizard.png)
 
+![Signup Form](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/9SignupForm.png)
+
 To learn more, please click here to dive deeper into the [Volunteer Genius Lava Template](Signup-Wizard---Volunteer-Genius)
 
 
