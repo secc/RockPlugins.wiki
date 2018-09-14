@@ -56,4 +56,14 @@ The rest of the block settings will need to be set as follows.  Please note, mor
 
 ![Signup Wizard Block Settings](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/7SignupWizardBlockSettings.png)
 
+### Step 7 - Save and Rejoice!
+
+Now just save the block settings and you should get something like this!  If you click signup on any of these options, it should take you to the signup form and drop the person into connections like expected.  Congratulations, you've just created your very first Signup Wizard!
+
+![Signup Wizard](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/8SignupWizard.png)
+
+To learn more, please click here to dive deeper into the [Volunteer Genius Lava Template](Signup-Wizard---Volunteer-Genius)
+
+
+
 
