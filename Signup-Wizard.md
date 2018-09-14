@@ -4,9 +4,9 @@ The Signup Wizard plugin is a set of blocks and lava files that allow for a good
 Once you have the plugin installed, please follow this tutorial to get started:
 
 1. [Setting Things Up](Signup-Wizard---Setting-Things-Up)
-2. [The Volunteer Genius signup](Signup-Wizard---Volunteer-Genius)
-3. [Card Page signup](Signup-Wizard---Card-Page)
-4. [Card Wizard signup](Signup-Wizard---Card-Wizard)
+2. [The Volunteer Genius Signup](Signup-Wizard---Volunteer-Genius)
+3. [Card Page Signup](Signup-Wizard---Card-Page)
+4. [Card Wizard Signup](Signup-Wizard---Card-Wizard)
 
 ## Some Examples
 The following screenshots show a couple examples of how we have used this functionality here at Southeast Christian Church.  This was our Easter Volunteers signup page in 2018.  It uses a customized version of the Card Wizard layout:
