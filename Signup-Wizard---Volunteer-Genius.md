@@ -28,5 +28,4 @@ Once that is saved, you should now see that the service time will automatically 
 
 ![Signup Form with Service Attribute](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/13SignupFormWithService.png)
 
-
 Now that the Volunteer Genius Signup hopefully makes a little more sense, please click here to learn a bit about the [Card Page Signup](Signup-Wizard---Card-Page-Signup)
