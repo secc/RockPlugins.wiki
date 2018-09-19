@@ -8,6 +8,8 @@ Once you have the plugin installed, please follow this tutorial to get started:
 3. [Card Page Signup](Signup-Wizard---Card-Page)
 4. [Card Wizard Signup](Signup-Wizard---Card-Wizard)
 
+## Administrator/Developer Information
+
 ## Some Examples
 The following screenshots show a couple examples of how we have used this functionality here at Southeast Christian Church.  This was our Easter Volunteers signup page in 2018.  It uses a customized version of the Card Wizard layout:
 
