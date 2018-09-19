@@ -40,7 +40,6 @@ Leaving the count value blank indicates "Unlimited" number of volunteers can sig
 
 Once you click save, the Volunteer Genius layout will produce something similar to the following:
 
-![Final Volunteer Genius](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/15FinalVolunteerGenius.png.png)
-
+![Final Volunteer Genius](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/15FinalVolunteerGenius.png)
 
 Now that the Volunteer Genius Signup hopefully makes a little more sense, please click here to learn a bit about the [Card Page Signup](Signup-Wizard---Card-Page-Signup)
