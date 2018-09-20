@@ -5,6 +5,7 @@ After installing the plugin, you will have access to a couple new blocks along w
 
 **Blocks** (under the SECC > Connections category)
 > Volunteer Signup Wizard
+
 > Volunteer Signup Form - Connections
 
 **Lava Templates**
