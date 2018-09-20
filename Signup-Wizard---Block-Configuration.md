@@ -1,3 +1,5 @@
+[< Back](Signup-Wizard)
+
 ### The Signup Wizard Block Configuration
 
 Once the Volunteer Signup Wizard block has been added to a page (Available in the SECC > Connections category when adding a block) when you click the "Settings" icon (the pencil edit icon, not the gear) you should see a settings page that, once filled in, will begin to look something like the following:
