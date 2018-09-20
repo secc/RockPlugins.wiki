@@ -13,3 +13,4 @@ Once the Volunteer Signup Wizard block has been added to a page (Available in th
 > * Defined Type:
 > * Schedule:
 > * Group Type Role:
+5. When a campus, or role partition is added, each applicable value is available for selection here.  Keep in mind that this might not show everything you expect depending on how the connection is configured.
