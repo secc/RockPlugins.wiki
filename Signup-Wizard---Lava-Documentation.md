@@ -5,8 +5,7 @@ You'll have the option to select from one of the following templates that come p
     
 > Genius     - This will output as a structured table similar to other signup systems out there  
 > CardPage   - This will output as a single page with panels containing cards.  This is probably best
-                 for outputting 1-2 partitions
-
+                 for outputting 1-2 partitions  
 > CardWizard - This is good for fairly complex signups with 2-4 partitions (Campus, DefinedType, Role, Schedule).
                  It will output and behave in a left-to-right animated set of cards and allow for signing up for
                  multiple roles or attributes at once.
