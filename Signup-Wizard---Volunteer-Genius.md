@@ -28,7 +28,7 @@ Once that is saved, you should now see that the service time will automatically 
 
 ![Signup Form with Service Attribute](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/13SignupFormWithService.png)
 
-### Now add some counts
+### Now Add Some Totals
 
 Now that the signup is setup, the next thing to setup is counts for the number of volunteers needed for each row.  The default configuration page once the block is configured brings you the "Totals" tab which allows you to enter a total number of volunteers needed for each combination of partition values.  This chart can be very large but can be narrowed down quickly.  
 
@@ -36,10 +36,12 @@ Now that the signup is setup, the next thing to setup is counts for the number o
 
 Leaving the count value blank indicates "Unlimited" number of volunteers can signup for a role.  A 0 indicates that the role is not being recruited.  Any other proper numeric value will simply be used as the limit.  The block will then calculate the number of connections already signed up for that set of partition values.
 
-### The final product
+### The Final Product
 
 Once you click save, the Volunteer Genius layout will produce something similar to the following:
 
 ![Final Volunteer Genius](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/15FinalVolunteerGenius.png)
+
+### Where to Go From Here
 
 Now that the Volunteer Genius Signup hopefully makes a little more sense, please click here to learn a bit about the [Card Page Signup](Signup-Wizard---Card-Page-Signup)
