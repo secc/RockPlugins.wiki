@@ -22,4 +22,4 @@ Once the Volunteer Signup Wizard block has been added to a page (Available in th
 
 ### Learning More
 
-The Lava tab is documented here: 
+The Lava tab is documented here: [Lava Documentation](Signup-Wizard---Lava-Documentation).  The Totals tab is fairly self-explanatory as long as know that a b
