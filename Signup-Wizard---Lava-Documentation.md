@@ -14,9 +14,8 @@ You'll have the option to select from one of the following templates that come p
 ### Available Merge Fields
 **ConnectionRequests** - This is a list which contains all of the connection requests for this signup wizard opportunity.
 
-**Tree** - This is a nested tree of data containing each partition as a child of the previous partition:
-
-`Tree properties can be accessed by {% for tree in Tree %}{{ tree.[PropertyKey] }}{% endfor %}.
+**Tree** - This is a nested tree of data containing each partition as a child of the previous partition.  The following output is a dump from a lava debug:
+`
 {
 
     [0]
