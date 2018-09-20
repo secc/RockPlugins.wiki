@@ -4,6 +4,7 @@ The Signup Wizard plugin is a set of blocks and lava files that allow for a fant
 After installing the plugin, you will have access to a couple new blocks along with associated Lava files which can be included/configured for various types of output:
 
 **Blocks** 
+
 The following blocks will be available under the "SECC > Connections" category:
 
 > Volunteer Signup Wizard
