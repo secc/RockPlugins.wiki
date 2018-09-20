@@ -22,4 +22,6 @@ Once the Volunteer Signup Wizard block has been added to a page (Available in th
 
 ### Learning More
 
-The Lava tab is documented here: [Lava Documentation](Signup-Wizard---Lava-Documentation).  The Totals tab is fairly self-explanatory as long as know that a b
+The Lava tab is documented here: [Lava Documentation](Signup-Wizard---Lava-Documentation).  The Totals tab is fairly self-explanatory with the following caveat: Leaving the count value blank indicates "Unlimited" number of volunteers can signup for a role. A 0 indicates that the role is not being recruited. Any other proper numeric value will simply be used as the limit. The block will then calculate the number of connections already signed up for that set of partition values.
+
+Outside of this documentation, it is recommended to just spend time playing with the settings and learning about them.  If you have any issues, please submit an issue using the "Issues" section above.
