@@ -3,12 +3,15 @@ The Signup Wizard plugin is a set of blocks and lava files that allow for a fant
 ## Features
 After installing the plugin, you will have access to a couple new blocks along with associated Lava files which can be included/configured for various types of output:
 
-**Blocks** (under the SECC > Connections category)
+**Blocks** 
+The following blocks will be available under the "SECC > Connections" category:
+
 > Volunteer Signup Wizard
 
 > Volunteer Signup Form - Connections
 
 **Lava Templates**
+
 You'll have the option to select from one of the following templates that come prebuilt for you with the Signup Wizard.  This is setup to encourage you to copy existing lava templates if you make modifications rather than modifying the default ones which come with the Signup Wizard plugin.
     
 > Genius     - This will output as a structured table similar to other signup systems out there
