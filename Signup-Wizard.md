@@ -19,7 +19,9 @@ You'll have the option to select from one of the following templates that come p
                  for outputting 1-2 partitions  
 > **CardWizard** - This is good for fairly complex signups with 2-4 partitions (Campus, DefinedType, Role, Schedule).
                  It will output and behave in a left-to-right animated set of cards and allow for signing up for
-                 multiple roles or attributes at once.
+                 multiple roles or attributes at once. 
+
+                 With this layout, you can also add and set the lava variable "partitionDescriptionShow" to "True" and it will show the description of each partition at the top.
 ## Getting Started
 Once you have the plugin installed, please follow this tutorial to get started:
 
