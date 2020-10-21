@@ -4,8 +4,9 @@
 
 Once the Volunteer Signup Wizard block has been added to a page (Available in the SECC > Connections category when adding a block) when you click the "Settings" icon (the pencil edit icon, not the gear) you should see a settings page that, once filled in, will begin to look something like the following:
 
-**Settings Documentation**
 ![Block Settings: Settings Tab](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/25Settings.png)
+
+**Settings Documentation**
 
 1. This is where you will set the signup form page.  This will be a separate page with the "Volunteer Signup Form - Connections" block on that page.
 2. Select the type of signup.  Currently this only contains "Connections" but, in the future, we plan to add "Groups" and possibly other options.
@@ -20,11 +21,12 @@ Once the Volunteer Signup Wizard block has been added to a page (Available in th
 
 
 **Lava Documentation**
+
 The Lava tab is documented here: [Lava Documentation](Signup-Wizard---Lava-Documentation).
 
-**Totals Documentation**
 ![Block Settings: Totals Tab](https://rock.secc.org/Content/RockBlog/Plugins/SignupWizard/26Totals.png)
 
+**Totals Documentation**
 
 1. This is used for mapping a specific selections to a group.  The group dropdown is populated by the connection settings.  NOTE: As of version 1.4 a limitation exists when using the card wizard layout with the CardWizardMode setting set to "Multiple".  When a volunteer selects more than one option the group will default to the very first mapped group regardless of how the totals are mapped on this page. 
 2. The total column is fairly self-explanatory with the following caveat: Setting the count value blank indicates "Unlimited" number of volunteers can signup for a role. A 0 indicates that the role is not being recruited. Any other proper numeric value will simply be used as the limit. The block will then calculate the number of connections already signed up for that set of partition values.
